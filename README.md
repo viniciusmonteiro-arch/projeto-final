@@ -1,42 +1,21 @@
-\# Projeto ETL \& Banco de Dados Relacional — Domínio Unimed
+#Projeto ETL e Banco de Dados Relacional - Unimed
 
+Projeto de modelagem de dados, implementação em PostgreSQL e carga ETL desenvolvida com Apache Hop, simulando o domínio de atendimentos médicos da Unimed Inconfidentes em Ouro Preto-MG.
 
+## Tecnologias Utilizadas
 
-Projeto acadêmico de modelagem de dados, implementação em \*\*PostgreSQL\*\* e pipeline de Extração, Transformação e Carga (\*\*ETL\*\*) desenvolvido com \*\*Apache Hop\*\*.
+Modelagem Conceitual e Lógica: brModelo
+Banco de Dados: PostgreSQL (banco `dbvinicius`, schema `public`)
+Geração de Dados: Python 3 (`csv`, `random`, `datetime`)
+Ferramenta de ETL: Apache Hop 2.20.0
 
-
-
-\## Arquitetura e Tecnologias
-
-
-
-\* \*\*Modelagem Conceitual e Lógica:\*\* brModelo
-
-\* \*\*SGBD:\*\* PostgreSQL (Banco `dbvinicius`, Schema `public`)
-
-\* \*\*Geração de Dados Sintéticos:\*\* Python 3 (`csv`, `random`, `datetime`)
-
-\* \*\*Ferramenta de ETL:\*\* Apache Hop (v2.20.0)
-
-
-
-\## Estrutura do Repositório
-
-
+## Estrutura de Pastas
 
 ```text
-
 ├── docs/                  # Diagramas (DER), modelo lógico e evidências do banco
-
 ├── sql/
-
-│   └── modelo\_fisico.sql  # Script DDL de criação das tabelas e restrições (PK/FK)
-
+│   └── modelo_fisico.sql  # Script DDL de criação das tabelas e restrições (PK/FK)
 ├── scripts/
-
-│   └── gerar\_dados.py     # Script Python reprodutível (seed=42) para geração dos CSVs
-
-├── dados/                 # Arquivos planos de origem (.csv)
-
-└── etl/                   # Pipelines modulares do Apache Hop (.hpl)
-
+│   └── gerar_dados.py     # Script Python (seed=42) para geração dos CSVs
+├── dados/                 # Arquivos de origem (.csv)
+└── etl/                   # Pipelines do Apache Hop (.hpl)
